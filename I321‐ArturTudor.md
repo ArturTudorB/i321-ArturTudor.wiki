@@ -13,6 +13,6 @@ Une fois installé, ouvrez votre cmd et tapez ` node -v ` pour vérifier si Node
 ## Installer npm
 Au moment que vous réussissez a installer Node js, npm s'installe aussi, automatiquement.
 Mais, pour être sur, on exécute la commande `npm install -g npm`, le but de cette commande c'est de mettre a jour le npm.
-Verifiez la version en utilisant la commande `npm -v`.
-Resultat attendu:
+Vérifiez la version en utilisant la commande `npm -v`.
+### Résultat attendu:
 `11.5.2`
